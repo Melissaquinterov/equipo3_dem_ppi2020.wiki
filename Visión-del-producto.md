@@ -1,3 +1,3 @@
 ### Es un proyecto para la comunidad que tiene como fin ayudar a los establecimientos públicos y a sus clientes. Se llama Openshop y es una plataforma Móvil que permite encontrar los productos o servicios que se prestan en cada uno de dichos establecimientos, sus horarios de trabajo y sus servicios generales a diferencia de otros, y también mediante esta plataforma podrás saber dónde se ubican y qué disponibilidades tienen, sin importar la hora, este producto te ahorra tiempo y te brinda una mayor comodidad y seguridad a la hora de necesitar un producto o servicio.
 
-https://i.ibb.co/4YcHwN0/Vision.png
+![](https://i.ibb.co/4YcHwN0/Vision.png)
